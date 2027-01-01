@@ -290,6 +290,35 @@ struct LCSettingsView: View {
                 }
                 
                 Section {
+                    HStack(spacing: 12) {
+                        AsyncImage(url: URL(string: "https://github.com/Lazurass.png")) { image in
+                            image.resizable().scaledToFill()
+                        } placeholder: {
+                            Image(systemName: "person.crop.circle.fill").resizable()
+                        }
+                        .frame(width: 42, height: 42)
+                        .clipShape(Circle())
+                        VStack(alignment: .leading, spacing: 3) {
+                            Text("Lazurass").font(.headline)
+                            Text("github.com/Lazurass").font(.caption).foregroundStyle(.secondary)
+                        }
+                        Spacer()
+                        Image(systemName: "arrow.up.right").foregroundStyle(.secondary)
+                    }
+                    .contentShape(Rectangle())
+                    .onTapGesture {
+                        if let url = URL(string: "https://github.com/Lazurass") { UIApplication.shared.open(url) }
+                    }
+                    HStack {
+                        Image(systemName: "arrow.triangle.branch")
+                        Button("Forked from Strata") {
+                            if let url = URL(string: "https://github.com/huzaifahshahid71-ops/Strata") { UIApplication.shared.open(url) }
+                        }
+                    }
+                } header: {
+                    Text("HoldIt")
+                }
+                Section {
                     HStack {
                         Image("GitHub")
                         Button("LiveContainer/LiveContainer") {
