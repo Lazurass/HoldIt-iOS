@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.svg" width="260" alt="HoldIt logo"></p>
+<p align="center"><img src="assets/logo.png" width="260" alt="HoldIt logo"></p>
 
 <h1 align="center">HoldIt</h1>
 
