@@ -1,15 +1,37 @@
-<div align="center">
-   <img width="217" height="217" src="./screenshots/livecontainer_icon.png" alt="Logo">
-</div>
-   
+<p align="center"><img src="assets/logo.svg" width="260" alt="HoldIt logo"></p>
 
-<div align="center">
-  <h1><b>LiveContainer</b></h1>
-  <p><i>An app launcher that runs iOS apps without actually installing them! </i></p>
-</div>
-<h6 align="center">
+<h1 align="center">HoldIt</h1>
 
-Crowdin Project: [![Crowdin](https://badges.crowdin.net/livecontainer/localized.svg)](https://crowdin.com/project/livecontainer) &nbsp;| &nbsp; Documentation:[livecontainer.github.io](https://livecontainer.github.io/docs/intro)
+<p align="center">HoldIt is a customizable app launcher for iPhone and iPad, built on LiveContainer with SideStore built in. Run your sideloaded apps and games inside one app, sign and refresh without a computer, and make the home screen yours.</p>
+
+<p align="center"><a href="https://github.com/Lazurass/HoldIt-iOS/releases">Releases</a> · <a href="https://github.com/Lazurass/HoldIt-iOS/issues">Issues</a> · <a href="https://github.com/LiveContainer/LiveContainer">Upstream LiveContainer</a></p>
+
+> **Status: in progress.** HoldIt is a fork of
+> [LiveContainer](https://github.com/LiveContainer/LiveContainer) and is
+> being built into its own launcher. The custom launcher UI is planned and
+> in progress — there is no HoldIt release yet, and nothing below should be
+> read as already shipped in HoldIt.
+
+## HoldIt features
+
+- **SideStore built in** — sign and refresh HoldIt itself, and sideload
+  apps, without a computer and without a separate SideStore install, like
+  the LiveContainer+SideStore build.
+- **SideStore button in the pill** — the SideStore icon sits right next to
+  the **+** sideload button in the bottom pill; tap it and it takes you
+  straight to SideStore inside HoldIt. *(In progress.)*
+- **Customizable launcher UI** — a home screen for your sideloaded apps
+  and games that you can make yours, on top of the LiveContainer engine.
+  *(Planned / in progress.)*
+- **One app, many apps inside** — run your sideloaded apps and games
+  inside HoldIt, so they do not each eat a free-developer-account app slot.
+
+---
+
+## Upstream: LiveContainer
+
+HoldIt is built on LiveContainer. The original project documentation,
+installation notes, credits and license are kept below.
 
 # LiveContainer
 

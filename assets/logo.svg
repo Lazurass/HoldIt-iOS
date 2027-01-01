@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="220" fill="#000000"/>
+  <!-- open flaps -->
+  <polygon points="250,420 130,300 390,190 512,320" fill="none" stroke="#7c3aed" stroke-width="34" stroke-linejoin="round"/>
+  <polygon points="774,420 894,300 634,190 512,320" fill="none" stroke="#7c3aed" stroke-width="34" stroke-linejoin="round"/>
+  <!-- inside of the box -->
+  <polygon points="250,420 512,320 774,420 512,560" fill="#000000"/>
+  <!-- apps inside -->
+  <rect x="415" y="385" width="82" height="82" rx="14" fill="#ffffff"/>
+  <rect x="527" y="385" width="82" height="82" rx="14" fill="#ffffff"/>
+  <rect x="415" y="487" width="82" height="82" rx="14" fill="#ffffff"/>
+  <rect x="527" y="487" width="82" height="82" rx="14" fill="#ffffff"/>
+  <!-- box front -->
+  <polygon points="512,560 250,420 250,700 512,840" fill="#7c3aed"/>
+  <polygon points="512,560 774,420 774,700 512,840" fill="#5b21b6"/>
+  <!-- sparkles -->
+  <path d="M210 180v56M182 208h56" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+  <path d="M850 520v40M830 540h40" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+  <path d="M790 760l14 38 38 14-38 14-14 38-14-38-38-14 38-14z" fill="#ffffff"/>
+  <path d="M220 820v40M200 840h40" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+</svg>
