@@ -313,6 +313,43 @@ struct LCSettingsView: View {
                 } footer: {
                     Text("lc.settings.warning".loc)
                 }
+
+                Section {
+                    HStack(spacing: 12) {
+                        AsyncImage(url: URL(string: "https://avatars.githubusercontent.com/u/295394833?v=4")) { image in
+                            image.resizable().scaledToFill()
+                        } placeholder: {
+                            Image(systemName: "person.crop.circle.fill")
+                                .resizable()
+                        }
+                        .frame(width: 42, height: 42)
+                        .clipShape(Circle())
+
+                        Button {
+                            if let url = URL(string: "https://github.com/Lazurass") {
+                                UIApplication.shared.open(url)
+                            }
+                        } label: {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Lazurass")
+                                Text("GitHub profile")
+                                    .font(.caption)
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+                    }
+
+                    HStack {
+                        Image(systemName: "arrow.triangle.branch")
+                        Button("Forked from Strata") {
+                            if let url = URL(string: "https://github.com/huzaifahshahid71-ops/Strata") {
+                                UIApplication.shared.open(url)
+                            }
+                        }
+                    }
+                } header: {
+                    Text("HoldIt")
+                }
                 
                 VStack{
                     Text(LCUtils.getVersionInfo())
