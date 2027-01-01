@@ -91,7 +91,7 @@ final class LCAppListViewController: UIViewController, LCAppModelDelegate, UISea
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "lc.appList.myApps".loc
+        title = "Library".loc
         navigationController?.navigationBar.prefersLargeTitles = true
         navigationItem.largeTitleDisplayMode = .always
         search.searchResultsUpdater = self
@@ -263,13 +263,8 @@ final class LCAppListViewController: UIViewController, LCAppModelDelegate, UISea
                 left.append(UIBarButtonItem(systemItem: .add, menu: menu))
             }
         }
-        if UserDefaults.sideStoreExist() {
-            left.append(makeSideStoreItem())
-        } else {
-            left.append(UIBarButtonItem(image: UIImage(systemName: "questionmark"), primaryAction: UIAction(title: "lc.helpView.title".loc) { [weak self] _ in
-                self?.showHelp()
-            }))
-        }
+        // HoldIt pins SideStore in the former help-button position.
+        left.append(makeSideStoreItem())
         navigationItem.leftBarButtonItems = left
         let link = UIBarButtonItem(image: UIImage(systemName: "link"), primaryAction: UIAction(title: "lc.appList.openLink".loc) { [weak self] _ in
             Task { await self?.promptForLink() }
