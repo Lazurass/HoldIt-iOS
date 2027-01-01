@@ -4,7 +4,9 @@
 
 <p align="center">HoldIt is a customizable app launcher for iPhone and iPad, built on LiveContainer with SideStore built in. Run your sideloaded apps and games inside one app, sign and refresh without a computer, and make the home screen yours.</p>
 
-<p align="center"><a href="https://github.com/Lazurass/HoldIt-iOS/releases">Releases</a> · <a href="https://github.com/Lazurass/HoldIt-iOS/issues">Issues</a> · <a href="https://github.com/LiveContainer/LiveContainer">Upstream LiveContainer</a></p>
+<p align="center"><a href="https://github.com/Lazurass/HoldIt-iOS/actions/workflows/build.yml"><img src="https://github.com/Lazurass/HoldIt-iOS/actions/workflows/build.yml/badge.svg?branch=holdit-strata-inspired-ui" alt="HoldIt build status"></a></p>
+
+<p align="center"><a href="https://github.com/Lazurass/HoldIt-iOS/actions/workflows/build.yml">Builds</a> · <a href="https://github.com/Lazurass/HoldIt-iOS/releases">Releases</a> · <a href="https://github.com/Lazurass/HoldIt-iOS/issues">Issues</a> · <a href="https://github.com/LiveContainer/LiveContainer">Upstream LiveContainer</a></p>
 
 > **Status: in progress.** HoldIt is a fork of
 > [LiveContainer](https://github.com/LiveContainer/LiveContainer) and is
@@ -136,7 +138,10 @@ Some apps may experience issues with their file pickers or not be able to apply 
 Unfortunately, not all apps work in LiveContainer, so we have a [compatibility list](https://github.com/LiveContainer/LiveContainer/labels/compatibility) to tell if there is apps that have issues. If they aren't on this list, then it's likely going run. However, if it doesn't work, please make an [issue](https://github.com/LiveContainer/LiveContainer/issues/new/choose) about it.
 
 ## Building
-Open Xcode, edit `DEVELOPMENT_TEAM[config=Debug]` in `xcconfigs/Global.xcconfig` to your team id and compile.
+
+Every push and pull request runs the [Xcode build workflow](https://github.com/Lazurass/HoldIt-iOS/actions/workflows/build.yml). Open a workflow run and download the `LiveContainer+SideStore.ipa` artifact after the build job succeeds. The workflow also produces a standalone `LiveContainer.ipa` artifact.
+
+For a local build, open Xcode, edit `DEVELOPMENT_TEAM[config=Debug]` in `xcconfigs/Global.xcconfig` to your team id and compile.
 
 ## Project structure
 ### Main executable
