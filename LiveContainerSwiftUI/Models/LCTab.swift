@@ -54,7 +54,8 @@ extension SharedModel {
         var items = LCUITweakHelper.tabBarItems().map {
             LCTab(id: $0.tag, title: $0.tabBarText, systemImage: $0.tabBarSystemImage, addOnItem: $0)
         }
-        items.append(LCTab(id: "apps", title: "lc.tabView.apps".loc, systemImage: "square.stack.3d.up.fill"))
+        items.append(LCTab(id: "apps", title: "Library", systemImage: "square.stack.3d.up.fill"))
+        items.append(LCTab(id: "liveboard", title: "LiveBoard", systemImage: "square.and.arrow.down.on.square"))
         if multiLCStatus == 0 {
             items.append(LCTab(id: "tweaks", title: "lc.tabView.tweaks".loc, systemImage: "wrench.and.screwdriver"))
         }
