@@ -263,13 +263,8 @@ final class LCAppListViewController: UIViewController, LCAppModelDelegate, UISea
                 left.append(UIBarButtonItem(systemItem: .add, menu: menu))
             }
         }
-        if UserDefaults.sideStoreExist() {
-            left.append(makeSideStoreItem())
-        } else {
-            left.append(UIBarButtonItem(image: UIImage(systemName: "questionmark"), primaryAction: UIAction(title: "lc.helpView.title".loc) { [weak self] _ in
-                self?.showHelp()
-            }))
-        }
+        // HoldIt replaces the help shortcut with a direct SideStore button.
+        left.append(makeSideStoreItem())
         navigationItem.leftBarButtonItems = left
         let link = UIBarButtonItem(image: UIImage(systemName: "link"), primaryAction: UIAction(title: "lc.appList.openLink".loc) { [weak self] _ in
             Task { await self?.promptForLink() }
