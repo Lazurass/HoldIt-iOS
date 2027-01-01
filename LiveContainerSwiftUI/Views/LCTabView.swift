@@ -115,6 +115,9 @@ struct LCTabView: View {
         case "apps":
             LCAppListView()
                 .ignoresSafeArea(.container)
+        case "liveboard":
+            LCAppListView()
+                .ignoresSafeArea(.container)
         case "tweaks":
             LCTweaksView()
         case "settings":
