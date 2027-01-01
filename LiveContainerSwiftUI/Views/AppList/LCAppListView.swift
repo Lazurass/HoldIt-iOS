@@ -11,6 +11,7 @@ enum LCAppListLayout: String, CaseIterable {
 
 // The tab bar and the optional Apps sheet both host the same UIKit navigation stack.
 struct LCAppListView: UIViewControllerRepresentable {
+    var titleText: String = "Library"
     @EnvironmentObject private var sharedModel: SharedModel
     @EnvironmentObject private var sceneDelegate: SceneDelegate
     @EnvironmentObject private var downloadHelper: DownloadHelper
@@ -22,6 +23,7 @@ struct LCAppListView: UIViewControllerRepresentable {
 
     func makeUIViewController(context: Context) -> UINavigationController {
         let home = LCAppListViewController(sharedModel: sharedModel, sceneDelegate: sceneDelegate, downloadHelper: downloadHelper)
+        home.titleText = titleText
         home.selectLayout = { layout = $0 }
         home.selectListSort = { listSort = $0 }
         return UINavigationController(rootViewController: home)
@@ -38,6 +40,7 @@ extension LCAppGridLayout {
 }
 
 final class LCAppListViewController: UIViewController, LCAppModelDelegate, UISearchResultsUpdating {
+    var titleText: String = "Library"
     let sharedModel: SharedModel
     let sceneDelegate: SceneDelegate
     let downloadHelper: DownloadHelper
@@ -91,7 +94,7 @@ final class LCAppListViewController: UIViewController, LCAppModelDelegate, UISea
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "Library".loc
+        title = titleText
         navigationController?.navigationBar.prefersLargeTitles = true
         navigationItem.largeTitleDisplayMode = .always
         search.searchResultsUpdater = self

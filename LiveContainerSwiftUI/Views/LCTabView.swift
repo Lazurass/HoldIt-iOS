@@ -113,10 +113,9 @@ struct LCTabView: View {
     private func tabContent(_ tab: LCTab) -> some View {
         switch tab.id {
         case "apps":
-            LCAppListView()
-                .ignoresSafeArea(.container)
+            HoldItLibraryView()
         case "liveboard":
-            LCAppListView()
+            LCAppListView(titleText: "LiveBoard")
                 .ignoresSafeArea(.container)
         case "tweaks":
             LCTweaksView()

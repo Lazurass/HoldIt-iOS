@@ -290,6 +290,42 @@ struct LCSettingsView: View {
                 }
                 
                 Section {
+                    Picker("Interface", selection: Binding(
+                        get: { HoldItStore.shared.interface },
+                        set: { HoldItStore.shared.interface = $0 }
+                    )) {
+                        ForEach(HoldItInterface.allCases) { item in
+                            Text(item.rawValue).tag(item)
+                        }
+                    }
+                    Toggle("Navigation sounds", isOn: Binding(
+                        get: { HoldItStore.shared.navigationSounds },
+                        set: { HoldItStore.shared.navigationSounds = $0 }
+                    )).tint(.purple)
+                    // HoldIt never refreshes automatically; refresh is manual in SideStore.
+                    HStack {
+                        Text("Automatic refresh")
+                        Spacer()
+                        Text("Off").foregroundStyle(.secondary)
+                    }
+                    Button {
+                        LCUtils.openSideStore()
+                    } label: {
+                        HStack(spacing: 10) {
+                            if let icon = BuiltInSideStoreAppInfo.shared.iconIsDarkIcon(true) {
+                                Image(uiImage: icon).resizable().scaledToFit()
+                                    .frame(width: 28, height: 28)
+                                    .clipShape(RoundedRectangle(cornerRadius: 7))
+                            }
+                            Text("Open SideStore (manual refresh)")
+                        }
+                    }
+                } header: {
+                    Text("HoldIt")
+                } footer: {
+                    Text("HoldIt does not refresh apps automatically. Open SideStore and refresh manually.")
+                }
+                Section {
                     HStack(spacing: 12) {
                         AsyncImage(url: URL(string: "https://github.com/Lazurass.png")) { image in
                             image.resizable().scaledToFill()
@@ -316,7 +352,7 @@ struct LCSettingsView: View {
                         }
                     }
                 } header: {
-                    Text("HoldIt")
+                    Text("About HoldIt")
                 }
                 Section {
                     HStack {
